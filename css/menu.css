@@ -1,0 +1,116 @@
+/* Page Header (reused across subpages potentially) */
+.page-header {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../assets/images/hero.png');
+    background-size: cover;
+    background-position: center;
+    padding: 150px 0 80px;
+    text-align: center;
+    color: #fff;
+}
+
+.page-header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    color: var(--accent-gold);
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* Menu Tabs */
+.menu-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.menu-tab {
+    background: transparent;
+    border: 1px solid var(--accent-gold);
+    color: var(--accent-gold);
+    padding: 10px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: var(--font-heading);
+    letter-spacing: 1px;
+}
+
+.menu-tab:hover,
+.menu-tab.active {
+    background-color: var(--accent-gold);
+    color: var(--bg-color);
+}
+
+/* Menu Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 40px;
+    padding-bottom: 80px;
+}
+
+.menu-item {
+    background-color: var(--bg-secondary);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.menu-item.hide {
+    display: none;
+}
+
+/* Animation for filtering */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.menu-item.show {
+    animation: fadeIn 0.5s forwards;
+}
+
+.menu-item img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.menu-item-info {
+    padding: 25px;
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgba(198, 163, 85, 0.2);
+    padding-bottom: 10px;
+}
+
+.menu-item-header h3 {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+}
+
+.menu-item-header .price {
+    font-size: 1.2rem;
+    color: var(--accent-gold);
+    font-weight: 700;
+}
+
+.menu-item-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}

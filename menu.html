@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Dawat</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Dawat</a>
+        <ul class="nav-links">
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="menu.html" class="nav-link active">Menu</a></li>
+            <li class="nav-item"><a href="reservation.html" class="nav-link">Reservation</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Curated flavors for the discerning palate.</p>
+        </div>
+    </header>
+
+    <!-- Menu Sections -->
+    <main class="container menu-container">
+        <!-- Categories for filtering (handled by JS) -->
+        <div class="menu-tabs">
+            <button class="menu-tab active" data-category="all">All</button>
+            <button class="menu-tab" data-category="starters">Starters</button>
+            <button class="menu-tab" data-category="mains">Mains</button>
+            <button class="menu-tab" data-category="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Starters -->
+            <div class="menu-item" data-category="starters">
+                <img src="assets/images/starter.png" alt="Scallops" loading="lazy">
+                <div class="menu-item-info">
+                    <div class="menu-item-header">
+                        <h3>Golden Scallops</h3>
+                        <span class="price">$24</span>
+                    </div>
+                    <p class="menu-item-desc">Pan-seared scallops, saffron foam, gold leaf.</p>
+                </div>
+            </div>
+            <div class="menu-item" data-category="starters">
+                <img src="assets/images/starter.png" alt="Tartare">
+                <div class="menu-item-info">
+                    <div class="menu-item-header">
+                        <h3>Wagyu Tartare</h3>
+                        <span class="price">$28</span>
+                    </div>
+                    <p class="menu-item-desc">Hand-cut Wagyu beef, quail egg, truffle oil.</p>
+                </div>
+            </div>
+
+            <!-- Mains -->
+            <div class="menu-item" data-category="mains">
+                <img src="assets/images/main.png" alt="Ribeye">
+                <div class="menu-item-info">
+                    <div class="menu-item-header">
+                        <h3>Truffle Ribeye</h3>
+                        <span class="price">$65</span>
+                    </div>
+                    <p class="menu-item-desc">Aged ribeye steak, wild mushrooms, truffle jus.</p>
+                </div>
+            </div>
+            <div class="menu-item" data-category="mains">
+                <img src="assets/images/main.png" alt="Sea Bass">
+                <div class="menu-item-info">
+                    <div class="menu-item-header">
+                        <h3>Chilean Sea Bass</h3>
+                        <span class="price">$58</span>
+                    </div>
+                    <p class="menu-item-desc">Miso glazed sea bass, bok choy, ginger dashi.</p>
+                </div>
+            </div>
+            <div class="menu-item" data-category="mains">
+                <img src="assets/images/main.png" alt="Duck">
+                <div class="menu-item-info">
+                    <div class="menu-item-header">
+                        <h3>Roasted Duck Breast</h3>
+                        <span class="price">$45</span>
+                    </div>
+                    <p class="menu-item-desc">Honey glazed duck, fig puree, roasted root vegetables.</p>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-item" data-category="desserts">
+                <img src="assets/images/dessert.png" alt="Chocolate Mousse">
+                <div class="menu-item-info">
+                    <div class="menu-item-header">
+                        <h3>Midnight Chocolate</h3>
+                        <span class="price">$18</span>
+                    </div>
+                    <p class="menu-item-desc">Dark chocolate mousse, gold leaf, raspberry coulis.</p>
+                </div>
+            </div>
+            <div class="menu-item" data-category="desserts">
+                <img src="assets/images/dessert.png" alt="Cheesecake">
+                <div class="menu-item-info">
+                    <div class="menu-item-header">
+                        <h3>Gold Leaf Cheesecake</h3>
+                        <span class="price">$16</span>
+                    </div>
+                    <p class="menu-item-desc">New York style cheesecake, salted caramel, edible gold.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Dawat</h3>
+                <p>Experience the art of fine dining.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>123 Gold Avenue, Metropolis</p>
+                <p>(555) 123-4567</p>
+                <p>reservations@lumiere.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Hours</h3>
+                <p>Mon-Sun: 5pm - 11pm</p>
+                <p>Happy Hour: 5pm - 7pm</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Dawat Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/global.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+
+</html>

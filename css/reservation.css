@@ -1,0 +1,153 @@
+/* Layout */
+.reservation-container {
+    padding-top: 40px;
+}
+
+.reservation-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+
+/* Form Styles */
+.booking-form {
+    background-color: var(--bg-secondary);
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--accent-gold);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid #333;
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Custom Calendar Icon Color Adjustment (Webkit only mostly) */
+::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* Validation Styles */
+.error-msg {
+    color: #ff6b6b;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    display: block;
+    height: 15px;
+    /* prevent jumps */
+}
+
+input.invalid,
+select.invalid {
+    border-color: #ff6b6b;
+}
+
+.form-feedback {
+    margin-top: 20px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.form-feedback.success {
+    background-color: rgba(76, 175, 80, 0.2);
+    border: 1px solid #4CAF50;
+    color: #4CAF50;
+}
+
+.form-feedback.error {
+    background-color: rgba(255, 87, 34, 0.2);
+    border: 1px solid #FF5722;
+    color: #FF5722;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Contact Info Aside */
+.info-card {
+    background-color: var(--bg-secondary);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-top: 3px solid var(--accent-gold);
+}
+
+.info-card h3 {
+    color: var(--text-primary);
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.info-card p {
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.time-highlight {
+    color: var(--accent-gold) !important;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.map-placeholder {
+    height: 200px;
+    background-color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    border: 1px solid #333;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .reservation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group-row {
+        grid-template-columns: 1fr;
+    }
+}
